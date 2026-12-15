@@ -71,7 +71,12 @@ TC20: A round ends in a draw.
 Expected: The draw score increases by one.
 
 TC21: Start another round.
-Expected: The board resets and scores remain.
+Expected: The board resets and scores remain unchanged.
 
-TC22: Choose not to play again.
+TC22: Choose to reset the score.
+Expected: All scores return to zero.
+
+TC23: Choose not to play again.
 Expected: The game exits.
+
+
